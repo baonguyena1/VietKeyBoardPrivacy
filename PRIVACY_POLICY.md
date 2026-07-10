@@ -1,7 +1,7 @@
-# Chính sách quyền riêng tư — VietKeyBoard
-# Privacy Policy — VietKeyBoard
+# Chính sách quyền riêng tư — VietBoard
+# Privacy Policy — VietBoard
 
-**Ứng dụng / App:** VietKeyBoard
+**Ứng dụng / App:** VietBoard
 **Định danh gói / Package:** com.baon.vietkeyboard
 **Nhà phát triển / Developer:** Bao Nguyen
 **Liên hệ / Contact:** dev.baon@gmail.com
@@ -12,7 +12,7 @@
 ## Tiếng Việt
 
 ### 1. Tóm tắt
-VietKeyBoard là bàn phím tiếng Việt/English cho HarmonyOS. Chúng tôi **không thu thập, không lưu trữ trên máy chủ và không truyền đi** nội dung bạn gõ. Mọi xử lý gõ phím, gợi ý từ và (tuỳ chọn) nhận dạng giọng nói đều diễn ra **hoàn toàn trên thiết bị của bạn**. Chúng tôi không có máy chủ thu thập dữ liệu, không có tài khoản người dùng, không quảng cáo và không chia sẻ dữ liệu với bên thứ ba.
+VietBoard là bàn phím tiếng Việt/English cho HarmonyOS. Chúng tôi **không thu thập, không lưu trữ trên máy chủ và không truyền đi** nội dung bạn gõ. Mọi xử lý gõ phím, gợi ý từ và (tuỳ chọn) nhận dạng giọng nói đều diễn ra **hoàn toàn trên thiết bị của bạn**. Chúng tôi không có máy chủ thu thập dữ liệu, không có tài khoản người dùng, không quảng cáo và không chia sẻ dữ liệu với bên thứ ba.
 
 ### 2. Dữ liệu chúng tôi KHÔNG thu thập
 - Nội dung bạn nhập (văn bản, mật khẩu, tin nhắn) — được xử lý tạm thời trong bộ nhớ để tạo ký tự/gợi ý rồi bỏ đi; **không** ghi log, **không** gửi đi.
@@ -52,7 +52,7 @@ Mọi thắc mắc về quyền riêng tư, vui lòng gửi email: **dev.baon@gm
 ## English
 
 ### 1. Summary
-VietKeyBoard is a Vietnamese/English keyboard for HarmonyOS. We **do not collect, store on any server, or transmit** what you type. All keystroke processing, word suggestions, and (optional) speech recognition happen **entirely on your device**. We operate no data-collection servers, have no user accounts, show no ads, and share no data with third parties.
+VietBoard is a Vietnamese/English keyboard for HarmonyOS. We **do not collect, store on any server, or transmit** what you type. All keystroke processing, word suggestions, and (optional) speech recognition happen **entirely on your device**. We operate no data-collection servers, have no user accounts, show no ads, and share no data with third parties.
 
 ### 2. Data we do NOT collect
 - Text you type (messages, passwords, content) — processed transiently in memory to produce characters/suggestions, then discarded; never logged, never transmitted.
